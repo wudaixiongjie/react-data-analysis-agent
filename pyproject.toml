@@ -1,0 +1,33 @@
+[project]
+name = "langchain-react-data-agent"
+version = "0.1.0"
+description = "A LangChain ReAct data analysis agent for CSV/XLSX datasets."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-classic>=1.0.0",
+    "langchain-core>=0.3.72",
+    "langchain-openai>=0.3.28",
+    "matplotlib>=3.9.2",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.3",
+    "pytest>=8.4.1",
+    "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+data-agent = "src.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
