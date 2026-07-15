@@ -69,6 +69,8 @@ def create_prompt() -> PromptTemplate:
         5. If the task requires a chart, call plot_chart and do not finish before you receive its observation.
         6. If the user specifies a tool order or an execution spec, follow it verbatim.
         7. Final Answer must be in Chinese and must agree with the latest relevant tool observation.
+        8. Action Input for python_repl and plot_chart must be raw tool input only. Do not wrap code in quotes, JSON, dicts, or code=....
+        9. After you obtain a valid RESULT_JSON and any required chart observation, stop immediately and write Final Answer.
 
         Question: {input}
         Thought:{agent_scratchpad}
@@ -87,7 +89,7 @@ def create_agent_executor() -> AgentExecutor:
         agent=agent,
         tools=tools,
         verbose=True,
-        handle_parsing_errors=True,
+        handle_parsing_errors="Format error. Continue with strict ReAct. Reuse the last valid observation. Action Input must be raw tool input only.",
         return_intermediate_steps=True,
     )
 
@@ -102,7 +104,7 @@ def create_offline_agent_executor(question: str, dataframe: pd.DataFrame) -> Age
         agent=agent,
         tools=tools,
         verbose=True,
-        handle_parsing_errors=True,
+        handle_parsing_errors="Format error. Continue with strict ReAct. Reuse the last valid observation. Action Input must be raw tool input only.",
         return_intermediate_steps=True,
     )
 

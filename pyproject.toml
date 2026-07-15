@@ -14,6 +14,7 @@ dependencies = [
     "pandas>=2.2.3",
     "pytest>=8.4.1",
     "python-dotenv>=1.0.1",
+    "streamlit>=1.47.0",
 ]
 
 [project.scripts]
@@ -31,3 +32,4 @@ packages = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

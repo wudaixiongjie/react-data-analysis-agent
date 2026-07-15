@@ -5,3 +5,8 @@ __pycache__/
 .idea/
 .env
 outputs/plot.png
+outputs/runs/
+outputs/evals/
+outputs/web_uploads/
+streamlit_stdout.log
+streamlit_stderr.log

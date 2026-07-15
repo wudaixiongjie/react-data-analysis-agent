@@ -62,7 +62,8 @@ plt.ylabel("Count")
 plt.tight_layout()
 """
     )
-    assert "绘图成功" in result
+    assert result.startswith("plot_ok:")
+    assert "nonwhite_pixels=" in result
     assert settings.plot_file.exists()
     assert settings.plot_file.stat().st_size > 0
 

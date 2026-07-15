@@ -1,0 +1,100 @@
+[
+  {
+    "id": "task4_a_01",
+    "category": "task4",
+    "query": "统计 Movie 和 TV Show 的数量并生成柱状图",
+    "expected": {
+      "required_values": { "Movie": 56, "TV Show": 43 },
+      "required_tools": ["python_repl", "plot_chart"],
+      "allowed_tools": ["get_column_info", "python_repl", "plot_chart"],
+      "should_create_plot": true,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_a_02",
+    "category": "task4",
+    "query": "请统计 Movie 和 TV Show 的数量，并用图表示出来",
+    "expected": {
+      "required_values": { "Movie": 56, "TV Show": 43 },
+      "required_tools": ["python_repl", "plot_chart"],
+      "allowed_tools": ["get_column_info", "python_repl", "plot_chart", "get_statistics"],
+      "should_create_plot": true,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_b_01",
+    "category": "task4",
+    "query": "计算所有电影的总时长",
+    "expected": {
+      "required_values": { "total_minutes": 5722 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "filter_data", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_b_02",
+    "category": "task4",
+    "query": "请计算电影的总时长，并给我总分钟数",
+    "expected": {
+      "required_values": { "total_minutes": 5722 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "filter_data", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_c_01",
+    "category": "task4",
+    "query": "找出演员人数大于10的电影中上映最早的电影、导演和片名",
+    "expected": {
+      "required_values": { "director": "Antoine Fuqua", "title": "Training Day" },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_c_02",
+    "category": "task4",
+    "query": "请找出演员人数大于10且上映最早的电影，并告诉我导演和片名",
+    "expected": {
+      "required_values": { "director": "Antoine Fuqua", "title": "Training Day" },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_d_01",
+    "category": "task4",
+    "query": "找出时长在3到20小时之间的电影",
+    "expected": {
+      "required_values": { "count": 1, "title": "King of Boys", "hours": 3.033333 },
+      "numeric_tolerance": 1e-6,
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "filter_data"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "task4_d_02",
+    "category": "task4",
+    "query": "请找出电影里时长在3到20小时之间的片子，并告诉我是哪一部",
+    "expected": {
+      "required_values": { "count": 1, "title": "King of Boys", "hours": 3.033333 },
+      "numeric_tolerance": 1e-6,
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "filter_data"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  }
+]

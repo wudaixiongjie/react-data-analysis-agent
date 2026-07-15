@@ -1,0 +1,173 @@
+[
+  {
+    "id": "para_a_01",
+    "category": "paraphrase",
+    "query": "请按类型统计，Movie 和 TV Show 分别有几条？",
+    "expected": {
+      "required_values": { "Movie": 56, "TV Show": 43 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "get_statistics"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_a_02",
+    "category": "paraphrase",
+    "query": "How many Movies and TV Shows are in this file?",
+    "expected": {
+      "required_values": { "Movie": 56, "TV Show": 43 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "get_statistics"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_a_03",
+    "category": "paraphrase",
+    "query": "这份表里电影有多少、剧集有多少，口径按 type 列来算",
+    "expected": {
+      "required_values": { "Movie": 56, "TV Show": 43 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_a_04",
+    "category": "paraphrase",
+    "query": "Can you count titles by type and tell me the Movie vs TV Show split?",
+    "expected": {
+      "required_values": { "Movie": 56, "TV Show": 43 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_b_01",
+    "category": "paraphrase",
+    "query": "把所有电影的分钟数加起来",
+    "expected": {
+      "required_values": { "total_minutes": 5722 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "filter_data", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_b_02",
+    "category": "paraphrase",
+    "query": "What is the total runtime of all movies in minutes?",
+    "expected": {
+      "required_values": { "total_minutes": 5722 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_b_03",
+    "category": "paraphrase",
+    "query": "只看 Movie，把 duration 提取成数字后求总和",
+    "expected": {
+      "required_values": { "total_minutes": 5722 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "filter_data"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_b_04",
+    "category": "paraphrase",
+    "query": "帮我算算所有电影一共放了多少分钟",
+    "expected": {
+      "required_values": { "total_minutes": 5722 },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_c_01",
+    "category": "paraphrase",
+    "query": "在 cast 超过 10 人的电影里，最早上映的是谁导的哪一部？",
+    "expected": {
+      "required_values": { "director": "Antoine Fuqua", "title": "Training Day" },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_c_02",
+    "category": "paraphrase",
+    "query": "Among movies with more than 10 cast members, which one was released first?",
+    "expected": {
+      "required_values": { "director": "Antoine Fuqua", "title": "Training Day" },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_c_03",
+    "category": "paraphrase",
+    "query": "找下演员阵容很大的电影，人数大于10时最老的一部片子叫什么、导演是谁",
+    "expected": {
+      "required_values": { "director": "Antoine Fuqua", "title": "Training Day" },
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_d_01",
+    "category": "paraphrase",
+    "query": "Which movie lasts between 3 and 20 hours?",
+    "expected": {
+      "required_values": { "count": 1, "title": "King of Boys", "hours": 3.033333 },
+      "numeric_tolerance": 1e-6,
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_d_02",
+    "category": "paraphrase",
+    "query": "有没有电影时长落在 3 到 20 小时之间？如果有告诉我片名",
+    "expected": {
+      "required_values": { "count": 1, "title": "King of Boys", "hours": 3.033333 },
+      "numeric_tolerance": 1e-6,
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "filter_data"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  },
+  {
+    "id": "para_d_03",
+    "category": "paraphrase",
+    "query": "按小时算，帮我筛出 3~20 小时的电影",
+    "expected": {
+      "required_values": { "count": 1, "title": "King of Boys", "hours": 3.033333 },
+      "numeric_tolerance": 1e-6,
+      "required_tools": ["python_repl"],
+      "allowed_tools": ["get_column_info", "python_repl", "filter_data"],
+      "should_create_plot": false,
+      "expected_status": "success"
+    }
+  }
+]
